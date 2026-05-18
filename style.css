@@ -1,0 +1,105 @@
+/* --- ZONE DE SUIVI DANS L'ÉCRAN --- */
+.suivi-sequences {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: rgba(0, 0, 0, 0.15);
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.ligne-suivi {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+
+.ligne-suivi span {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #a0aec0;
+    width: 90px;
+    text-align: left;
+}
+
+/* Le conteneur aligné des petites cases */
+.cases-container {
+    display: flex;
+    gap: 6px;
+}
+
+/* Style général de chaque petite case de suivi */
+.case-suivi {
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: #2d3748; /* Couleur vide par défaut */
+    transition: all 0.2s ease;
+}
+body {
+    background-color: #11141a; /* Fond sombre moderne pour faire ressortir les couleurs */
+    color: #ffffff;            /* Texte blanc par défaut */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    /* Centrage absolu du jeu au milieu de la page */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;        /* Prend toute la hauteur de l'écran du navigateur */
+    
+    margin: 0;                /* Supprime les marges invisibles du navigateur */
+    overflow: hidden;         
+}
+
+.case-suivi.bg-r  { background-color: red; box-shadow: 0 0 6px #ef4444; }
+.case-suivi.bg-b  { background-color: blue; box-shadow: 0 0 6px #3b82f6; }
+.case-suivi.bg-y  { background-color: yellow; box-shadow: 0 0 6px #eab308; }
+.case-suivi.bg-g  { background-color: green; box-shadow: 0 0 6px #10b981; }
+.case-suivi.bg-bl { background-color: black; border-color: #4a5568; }
+.case-suivi.bg-w  { background-color: white; box-shadow: 0 0 6px #ffffff; }/* --- GRILLE DES CARTES --- */
+
+.bouttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 colonnes de boutons */
+    gap: 15px;
+    justify-items: center;
+    margin-top: 20px;
+}
+
+/* Style de base de chaque bouton de couleur */
+.card {
+    width: 100px;
+    height: 100px; /* On en fait des carrés puisqu'ils ne jouent plus le rôle de cartes */
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    cursor: pointer;
+    opacity: 0.6; /* Effet légèrement "éteint" par défaut */
+    transition: transform 0.1s, opacity 0.2s, box-shadow 0.2s;
+}
+
+/* Effet visuel quand le joueur survole ou clique sur un bouton */
+.card:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+.card:active {
+    transform: scale(0.95);
+    opacity: 1 !important; /* Flash au maximum lors du clic */
+}
+
+/* --- COULEURS FIXES DES BOUTONS --- */
+.card.red    { background-color: red; box-shadow: 0 4px 10px rgba(239, 68, 68, 0.2); }
+.card.bleu   { background-color: blue; box-shadow: 0 4px 10px rgba(59, 130, 246, 0.2); }
+.card.yellow { background-color: yellow; box-shadow: 0 4px 10px rgba(234, 179, 8, 0.2); }
+.card.green  { background-color: green; box-shadow: 0 4px 10px rgba(16, 185, 129, 0.2); }
+.card.black  { background-color: black; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); border-color: #454f5e; }
+.card.white  { background-color: white; box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2); }
+
+/* Si jamais tu veux faire flasher un bouton du bas via le JavaScript */
+.card.active {
+    opacity: 1 !important;
+}
