@@ -1,33 +1,46 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jeu du Simon - Cartes</title>
-    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="style_for_me.css">
 </head>
-<body>
+
+<body id="dark-yellow">
+    <header>
+        <button onclick="changeTheme()" id="theme">
+            change theme
+        </button>
+    </header>
 
     <div class="game-container">
-        
+
         <!-- SECTION 1 : L'ÉCRAN D'AFFICHAGE AVEC HISTORIQUE VISUEL -->
         <div class="section-ecran">
-            <h1>Commençons le jeu</h1>
-            <div class="ecran" id="ecran">Prêt ? Cliquez sur Start</div>
-            
+            <h1>MEMORY GAME</h1>
+            <div class="clock-message">
+                <div class="ecran" id="ecran">Ready ? Click on Start</div>
+                <div>
+                    <h4 id="clock"></h4>
+                </div>
+            </div>
+
             <!-- Zone des lignes de suivi -->
             <div class="suivi-sequences">
                 <!-- Ligne de la combinaison générée par l'IA -->
                 <div class="ligne-suivi">
-                    <span>Ordre :</span>
+                    <span>Colors order</span>
                     <div class="cases-container" id="ordreIA">
                         <!-- Les cases générées par le JS viendront ici -->
                     </div>
                 </div>
-                
+
                 <!-- Ligne des tentatives du joueur -->
                 <div class="ligne-suivi">
-                    <span>Votre choix :</span>
+                    <span>Your choice</span>
                     <div class="cases-container" id="ordreJoueur">
                         <!-- Les cases cliquées par le joueur viendront ici -->
                     </div>
@@ -35,12 +48,12 @@
             </div>
         </div>
 
-    
+
         <div class="section-jeu">
             <div class="controls">
                 <button id="start">START</button>
-                <button id="reset">Reset</button>
-                <button id="nextlevel">Next Level</button>
+                <button id="reset">RESET</button>
+                <button id="nextlevel">NEXT LEVEL</button>
             </div>
 
             <div class="bouttons">
@@ -57,4 +70,5 @@
 
     <script src="app.js"></script>
 </body>
+
 </html>

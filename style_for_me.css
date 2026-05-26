@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+:root {
+    --primary-text-color: #FBFC09;
+    --bg-primary-color: #122837;
+    --bg-opacity-color: #80868946;
+
+    --bg-green-sky-color: #07197E;
+    --green-sky-text-color: #02F5A1;
+
+    --bg-pink-color: #ADDFF1;
+    --pink-text-color: #003152;
+}
+
+
+body#dark-yellow {
+    transition: 500ms ease-in-out;
+    background-color: var(--bg-primary-color);
+    color: var(--primary-text-color);
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body#dark-pink {
+        transition: 500ms ease-in-out;
+
+    background-color: var(--bg-pink-color);
+    color: var(--pink-text-color);
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body#dark-green-sky {
+        transition: 500ms ease-in-out;
+
+    background-color: var(--bg-green-sky-color);
+    color: var(--green-sky-text-color);
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.game-container {
+    /* border: 2px sienna solid; */
+    /* box-shadow: 6px 6px 6px #00000041; */
+    border-radius: 8px;
+    padding: 10px 20px;
+    background: rgba(216, 191, 216, 0.217);
+}
+
+.section-ecran h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: var(--bg-opacity-color);
+    padding: 20px 50px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+#ecran {
+    text-align: start;
+    font-size: large;
+    font-weight: bolder;
+    padding: 20px;
+}
+
+.suivi-sequences .ligne-suivi {
+    padding: 5px 10px;
+}
+
+.section-jeu .controls {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+
+.controls button {
+    padding-block: 8px;
+    cursor: pointer;
+    border-radius: 0;
+    border: none;
+    font-weight: bolder;
+    border-radius: 20px;
+    transition: 300ms ease-out;
+}
+
+.controls button:hover{
+    opacity: 60%;
+    scale: 1.05;
+    box-shadow: rgba(159, 159, 159, 0.395) 3px 3px 6px;
+}
+
+.bouttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+    /* border: var(--primary-text-color) 1px solid; */
+}
+
+.bouttons button {
+    padding: 25px;
+    cursor: pointer;
+    border: none;
+}
+
+.bouttons button:hover {
+    scale: 1.05;
+    box-shadow: var(--bg-opacity-color) 6px 6px 6px;
+}
+
+#r,
+.bg-r {
+    background-color: red;
+}
+
+#b,
+.bg-b {
+    background-color: blue;
+}
+
+#y,
+.bg-y {
+    background-color: yellow;
+}
+
+#g,
+.bg-g {
+    background-color: green;
+}
+
+#bl,
+.bg-bl {
+    background-color: black;
+}
+
+#w,
+.bg-w {
+    background-color: white;
+}
+
+#ordreJoueur {
+    display: flex;
+}
+
+#ordreJoueur div,
+.case-suivi {
+    margin: 5px;
+    padding: 10px 20px;
+    z-index: 5;
+}
+
+.cases-container {
+    display: flex;
+}
+
+.ligne-suivi span {
+    display: inline-block;
+    padding: 10px;
+    /* border: 2px lime solid; */
+}
+
+.ligne-suivi {
+    display: flex;
+    border: #003152 2px solid;
+    margin-block: 5px;
+
+}
+
+#start {
+    background-color: rgba(11, 170, 5, 0.813);
+}
+
+#reset {
+    background-color: rgb(220, 46, 46);
+}
+
+#nextlevel {
+    background-color: rgb(39, 135, 219);
+}
+
+#clock {
+    background-color: transparent;
+    color: var(--bg-primary-color);
+}
+
+.clock-message {
+    display: flex;
+    width: 100%;
+    position: relative;
+}
+
+#clock {
+    position: absolute;
+    right: 5px;
+    top: 18px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    transition: 900ms ease;
+}
+
+header {
+    position: fixed;
+    top: 20px;
+}
+
+header button {
+    padding: 10px 20px;
+    background-color: #80868946;
+    border: none;
+    cursor: pointer;
+}
